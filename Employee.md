@@ -1,0 +1,105 @@
+請加入LINE官方帳號 @567dgqyu。 <br/>
+![LINE Add Friends](https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE.png)
+
+## 登入
+- 點選**登入選單**或**歡迎訊息**進行綁定 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1463.PNG" height="500"> <br/>
+- 輸入`ubn`、`email`、`password`，點選**登入**，登入成功後選單會自動切換至**主選單** <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1464.PNG" height="500">
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/截圖 2020-07-10 上午11.55.38.png" height="500"> <br/>
+- 如忘記密碼，請點選**忘記密碼**，並輸入已註冊之`email`，系統會寄發一封密碼重設信至你的信箱 <br/>
+- 如為首次登入，登入成功後系統會自動寄發一封密碼重設信至你的信箱，點選郵件中的連結即可重設密碼
+
+## 新增假單
+點選**主選單**中的**新增假單**，輸入**開始日期**、**結束日期**、**假勤類別**、**假勤事由**、**職務代理人**，並點選**送出假單**。其中**職務代理人**系統會自動抓取同部門的員工作為選項。<br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/截圖 2020-07-10 下午12.06.05.png" height="500"> <br/>
+成功送出假單後，系統會傳送訊息通知申請人假單已成功送出。 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954271.192061.JPG" height="500"> <br/>
+
+## 簽核假單
+在員工送出假單後，系統會傳送訊息給**代理人**，並進入**簽核假單**的階段，以下是簽核流程及可能發生的情境。 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/截圖 2020-07-10 下午12.14.14.png" height="500"> <br/>
+
+- 情境⼀：代理⼈同意、主管同意
+1. 代理⼈同意 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954287.520916.JPG" height="500"> <br/>
+2. 系統傳送「代理人已批准假單訊息給」**請假者**、傳送「是否批准假單」訊息給**部門主管**<br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954318.348889.JPG" height="500"> <br/>
+3. 主管同意 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954325.989308.JPG" height="500"> <br/>
+4. 系統傳送「主管已批准假單」訊息給**請假者**<br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954337.947009.JPG" height="500"> <br/>
+=> 假單申請成功
+
+- 情境⼆：代理人同意、主管拒絕
+1. 代理⼈同意 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954386.384724.JPG" height="500"> <br/>
+2. 系統傳送「代理人已批准假單」訊息給**請假者**、傳送「是否批准假單？」訊息給**主管**<br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954398.955895.JPG" height="500"> <br/>
+3. 主管拒絕 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954409.686478.JPG" height="500">
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1476.PNG" height="500"> <br/>
+4. 系統傳送「主管已拒絕假單」訊息給**請假者**<br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954444.848882.JPG" height="500"> <br/>
+=> 假單申請失敗
+
+- 情境三：代理人拒絕
+1. 代理⼈拒絕 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954287.520916.JPG" height="500"> <br/>
+2. 系統傳送「代理人已拒絕假單」訊息給**請假者**<br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/LINE_capture_615954500.939051.JPG" height="500"> <br/>
+=> 假單申請失敗
+
+## 假單管理
+- 點選**主選單**中的**假單管理**，**請假者**可在此查看自己的請假紀錄
+- 點選橫列會顯示假單之詳細資訊
+- 上方選單可依假單**開始日期**之月份進行篩選 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/截圖 2020-07-10 下午12.21.45.png" height="500"> <br/>
+
+## 簽核管理
+- 點選**主選單**中的**簽核管理**，**代理人**及**主管**可在此查看自己被指定為**代理人**或**主管**之假單資訊
+- 上方選單可切換**簽核身份**及**簽核狀態**
+- 左側箭頭可展開假單，查看其詳細資訊，如為未簽核之假單會顯示**批准**及**拒絕**按鈕，亦可於此**簽核假單** <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/截圖 2020-07-10 下午12.23.09.png" height="500"> <br/>
+
+## 打卡
+點選**主選單**中的**打卡**，進入**打卡選單**。點選左側之箭頭，可返回**主選單**。 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/截圖 2020-07-10 下午12.41.31.png" height="150">
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1487.jpg" height="150"> <br/>
+
+### 簽到
+- 點選**打卡選單**中的**簽到**，並允許位置存取 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1488.PNG" height="500"> <br/>
+- 點選**簽到**按鈕，系統會記錄你當前的**時間**及**位置**資訊 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1489.PNG" height="500"> <br/>
+- 每日只能簽到一次 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1492.PNG" height="500"> <br/>
+
+### 簽退
+- 點選**打卡選單**中的**簽退**，並允許位置存取 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1488.PNG" height="500"> <br/>
+- 點選**簽退**按鈕，系統會記錄你當前的**時間**及**位置**資訊 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1493.PNG" height="500"> <br/>
+- 每日只能簽退一次，且須先**簽到**後才能**簽退** <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1490.PNG" height="500"> <br/>
+
+### 打卡記錄
+- 點選**打卡選單**中的**打卡記錄**，可在此查看自己的打卡記錄 <br/>
+- 上方選單可依打卡**日期**之月份進行篩選 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1495.PNG" height="500"> <br/>
+
+## 設定
+點選**主選單**中的**設定**，進入**設定**。點選左側之箭頭，可返回**主選單**。 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/截圖 2020-07-10 下午12.41.31.png" height="150">
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1496.jpg" height="150"> <br/>
+
+### 重設密碼
+- 點選**設定**中的**重設密碼**
+- 點選**發送密碼重設信**，系統會寄發一封密碼重設信至你的信箱，點選郵件中的連結即可重設密碼 <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/IMG_1497.PNG" height="500">
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/截圖 2020-07-10 下午12.34.23.png" height="500"> <br/>
+
+### 登出
+- 點選**設定**中的**登出** <br/>
+- 點選**登出**，登出成功後選單會自動切換至**登入選單** <br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/feature/punch/pictures/wiki/截圖 2020-07-10 下午12.35.48.png" height="500"> <br/>
