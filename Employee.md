@@ -44,7 +44,7 @@ After an employee submits a leave application, the system will notify the design
 <br/>
 => Leave Application Successes
 
-### Scenario B: Substitute approved & Supervisor disapproved
+### Scenario B: Substitute Approved & Supervisor Disapproved
 1. Substitute Approval <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954386.384724.JPG" height="500"> <br/>
 <br/>
