@@ -11,11 +11,12 @@ At **LINE Developers**, go to **LIFF** and click **Add** to create a new LIFF ap
 ![LIFF URL](https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LIFF.png)
 
 # Rich Menu
-這裡我們需要創建4個Rich Menus，分別是`MAIN`、`SIGNIN`、`SETTING`、`PUNCHIN`。
+For this project, we will need for Rich Menus, which are `MAIN`, `SIGNIN`, `SETTING` and `PUNCHIN`.
+
 ## Create Rich Menu
-1. 在創建前，請先將[此頁](https://github.com/yansinhuang/iLeaves/tree/master/richmenu)檔案內的`{YOUR_LIFF_URL}`替換為你的前端頁面網址
-2. 使用`https://api.line.me/v2/bot/richmenu`創建Rich Menu，並在`body`帶入剛剛修改好的檔案
-3. 創建成功後，你會取得4組Rich Menu ID
+1. Before we start to create them, please first replace the `{YOUR_LIFF_URL}` in the files at this [page](https://github.com/yansinhuang/iLeaves/tree/master/richmenu) with your front-end web URLs.
+2. Create Rich Menus through the API call `https://api.line.me/v2/bot/richmenu` and replace `body` with the files you just updated in Step 1.
+3. Once completed, you will obtain 4 Rich Menu IDs. Keep them properly for later use.
 
 ## Upload Rich Menu Image
 使用`https://api.line.me/v2/bot/richmenu/{RICHMENU_ID}/content`為你的Rich Menus上傳圖片，並在`RICHMENU_ID`帶入[上一步](#Create-Rich-Menu)獲得的Rich Menu ID、在`body`帶入[此頁](https://github.com/yansinhuang/iLeaves/tree/master/pictures/richmenu)的圖片。
