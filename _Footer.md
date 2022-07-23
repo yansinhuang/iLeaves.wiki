@@ -1,1 +1,1 @@
-_Wiki Author [Eileen](mailto:yansin@appmaster.cc?subject=[GitHub]ezbot)_
+_Wiki Author [Eileen](mailto:yansinh@student.unimelb.edu.au?subject=[GitHub]iLeaves)_
