@@ -1,12 +1,12 @@
 # Create a LINE Developers Account
-由於本專案的功能建構於LINE中，你需要在[LINE Developers](https://developers.line.biz/en/)註冊一個商用帳號。
+Since this project is closely connected with LINE, you need to first register a business account at [LINE Developers](https://developers.line.biz/en/).
 
 # Create a New Channel
-申請一個**LINE Login Channel**。如僅作測試用，你只需要申請**輕用量方案**，該方案是免費的。
+Apply for a **LINE Login Channel**. If you're only use it for testing, you only need the free plan.
 
 # LIFF
 ## Create LIFF
-在**LINE Developers**中，打開**LIFF**，點選**Add**以新增LIFF app。在後端我們會使用到3個LIFF app，請分別新增並在**EndPoint URL**填入`{YOUR_HOSTING_URL}/signIn/`、`{YOUR_HOSTING_URL}/reject_sub/`、`{YOUR_HOSTING_URL}/reject_super/`。成功新增後請將**LIFF URL**複製到`src/config/index.js`內的`config.liff.signInPage`、`config.liff.reject_sub`、`config.liff.reject_super`中。
+At **LINE Developers**, go to **LIFF** and click **Add** to create a new LIFF app. For the back-end of this project, we will need 3 LIFF apps. Please create them and put `{YOUR_HOSTING_URL}/signIn/`, `{YOUR_HOSTING_URL}/reject_sub/` and `{YOUR_HOSTING_URL}/reject_super/` at **EndPoint URL** respectively. Once completed, go to `src/config/index.js` and copy your **LIFF URL** to `config.liff.signInPage`, `config.liff.reject_sub` and `config.liff.reject_super`.
 
 ![LIFF URL](https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LIFF.png)
 
