@@ -1,5 +1,5 @@
 # HR Management Interface
-如[此頁](https://github.com/yansinhuang/iLeaves/wiki/HR)所述，目前HR只能以手動呼叫API管理員工資料，為方便HR人員操作，有必要建立後台管理系統。
+As this [page](https://github.com/yansinhuang/iLeaves/wiki/HR) mentioned, currently we have make manual API call to manage employees' data. In order to facilitate this process, it's necessary to create user interface for the background management system.
 
 # Social Login
 目前的模式是由HR建立員工資料後提供登入資訊給員工，若能串接第三方登入，將能減少HR與員工之間的溝通成本，員工也不需要額外記憶新的帳號密碼。
