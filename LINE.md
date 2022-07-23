@@ -24,11 +24,11 @@ Upload images for your Rich Menus through the API call `https://api.line.me/v2/b
 ## Set the Default Rich Menu
 Set the default Rich Menu through the API call `https://api.line.me/v2/bot/user/all/richmenu/{RICHMENU_ID}`. Replace `RICHMENU_ID` with the `SIGNIN` Rich Menu ID you have obtained in the [previous step](#Create-Rich-Menu).
 
-# Set Configuration
-請在**LINE Developers**中執行以下1-4步驟：
-1. 打開**Basic Settings**，將**Channel ID**複製到`src/config/index.js`內的`config.line.id`中。
-2. 打開**Basic Settings**，將**Channel secret**複製到`src/config/index.js`內的`config.line.secret`中。
-3. 打開**Messaging API>Channel access token>Channel access token (long-lived)**，點選**issue**以產生**Channel access token**，並將產生的token複製到`src/config/index.js`內的`config.line.accessToken`中。
+# Configuration
+Please execute steps 1-4 at **LINE Developers**:
+1. Go to **Basic Settings** and find `Channel ID`. Go to `src/config/index.js` and copy `Channel ID` to `config.line.id`
+2. Go to **Basic Settings** and find `Channel secret`. Go to `src/config/index.js` and copy `Channel secret` to `config.line.secret`.
+3. Go to **Messaging API>Channel access token>Channel access token (long-lived)**. Click **issue** to generate a **Channel access token**. Go to `src/config/index.js` and copy the token generated to `config.line.accessToken`.
 4. 打開**Messaging API>Webhook settings>Webhook URL**，將`{YOUR_API_URL}/message/linewebhook`填入該欄位，並點選**Verify**。`YOUR_API_URL`可以在[此步驟](https://github.com/yansinhuang/iLeaves/wiki/Firebase)使用的Firebase Console中的**Functions>資訊主頁**中找到。
 
 ![YOUR_API_URL](https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/webhook.png)
