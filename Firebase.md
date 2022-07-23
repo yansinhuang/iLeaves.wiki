@@ -1,10 +1,10 @@
-iLeaves是基於Firebase進行開發的專案，因此若要clone此專案，你需要先在Firebase創建一個新的project。
+iLeaves's server and database are deployed on Firebase. To clone this project, you first need to create a project on Firebase.
 
 # Create a Firebase Project
-在[Firebase console](https://console.firebase.google.com/u/0/)建立一個Firebase Project。
+Create a Firebase Project at [Firebase console](https://console.firebase.google.com/u/0/).
 
 # Initialize the SDK
-請依照以下步驟為你的Firebase Project建立**Private Key**，詳細可參考此份[文件](https://firebase.google.com/docs/admin/setup?authuser=0#initialize-sdk)。
+Follow the following steps to create a **Private Key** for your Firebase Project. Refer this [document](https://firebase.google.com/docs/admin/setup?authuser=0#initialize-sdk) for more details.
 ```
 1. In the Firebase console, open Settings > Service Accounts.
 
