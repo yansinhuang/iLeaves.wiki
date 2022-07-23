@@ -4,7 +4,7 @@ Please join iLeaves LINE official account @567dgqyu to access the following feat
 ## Sign in
 - Click **Sign In Menu** or **Welcome Message** to Bind your LINE account to iLeaves account<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1463.PNG" height="500"> <br/>
-- 輸入`ubn`、`email`、`password`，點選**登入**，登入成功後選單會自動切換至**主選單** <br/>
+- Enter `ubn`, `email` and `password` and click **Sign In**. Upon successful sign-in, the **Sign In Menu** will automatically switch to the **Main Menu**. <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1464.PNG" height="500">
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 上午11.55.38.png" height="500"> <br/>
 - 如忘記密碼，請點選**忘記密碼**，並輸入已註冊之`email`，系統會寄發一封密碼重設信至你的信箱 <br/>
