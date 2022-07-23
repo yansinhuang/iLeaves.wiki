@@ -40,12 +40,14 @@ After an employee submits a leave application, the system will notify the design
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954325.989308.JPG" height="500"> <br/>
 <br/>
-4. 系統傳送「主管已批准假單」訊息給**請假者**<br/>
+4. The system sends a message to the applicant saying "Your leave application has been approved by your supervisor.". <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954337.947009.JPG" height="500"> <br/>
-=> 假單申請成功
+<br/>
+=> Leave application success
 
-- 情境⼆：代理人同意、主管拒絕
-1. 代理⼈同意 <br/>
+### Scenario B: Substitute approved & Supervisor disapproved
+1. Substitute approval <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954386.384724.JPG" height="500"> <br/>
 2. 系統傳送「代理人已批准假單」訊息給**請假者**、傳送「是否批准假單？」訊息給**主管**<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954398.955895.JPG" height="500"> <br/>
