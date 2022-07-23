@@ -76,15 +76,15 @@ After an employee submits a leave application, the system will notify the design
 => Leave application fails
 
 ## Leave Management
-* Click the Leave Management button on the Main Menu. Employees can view their leave application history here.
+* Click the **Leave Management** button on the **Main Menu**. Employees can view their leave application history here.
 * To view leave details, click on the row.
 * Using the dropdown menu at the top, you can filter the leaves based on the start date month. <br/>
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.21.45.png" height="500"> <br/>
 
-## 簽核管理
-- 點選**主選單**中的**簽核管理**，**代理人**及**主管**可在此查看自己被指定為**代理人**或**主管**之假單資訊
-- 上方選單可切換**簽核身份**及**簽核狀態**
+## Leave Approval Management
+* Click the **Leave Approval Management** button on the **Main Menu**. Substitutes and supervisors can view the details of leaves assigned to them.
+* Use the dropdown menu at the top of the page to filter leaves by roles and approval status.
 - 左側箭頭可展開假單，查看其詳細資訊，如為未簽核之假單會顯示**批准**及**拒絕**按鈕，亦可於此**簽核假單** <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.23.09.png" height="500"> <br/>
 
