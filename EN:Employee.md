@@ -107,9 +107,9 @@ Click the **Clock in/out** button on the **Main Menu** and the **Main Menu** wil
 - Each employee can only clock out once a day. In order to clock out, you must clock in first. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1490.PNG" height="500"> <br/>
 
-### 打卡記錄
-- 點選**打卡選單**中的**打卡記錄**，可在此查看自己的打卡記錄 <br/>
-- 上方選單可依打卡**日期**之月份進行篩選 <br/>
+### Attendance tracking
+- Click the **Attendance Tracking** button on the **Clock In/Out Menu**. You can view your clock in/out history here. <br/>
+- Using the dropdown menu at the top, you can filter the clock in/out history by month. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1495.PNG" height="500"> <br/>
 
 ## 設定
