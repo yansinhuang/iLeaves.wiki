@@ -44,26 +44,36 @@ After an employee submits a leave application, the system will notify the design
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954337.947009.JPG" height="500"> <br/>
 <br/>
-=> Leave application success
+=> Leave application successes
 
 ### Scenario B: Substitute approved & Supervisor disapproved
 1. Substitute approval <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954386.384724.JPG" height="500"> <br/>
-2. 系統傳送「代理人已批准假單」訊息給**請假者**、傳送「是否批准假單？」訊息給**主管**<br/>
+<br/>
+2. The system sends a message to the applicant saying "Your leave application has been approved by your substitute.". Likewise, the department supervisor receives a message asking "Do you approve this leave application?". <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954398.955895.JPG" height="500"> <br/>
-3. 主管拒絕 <br/>
+<br/>
+3. Supervisor disapproval <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954409.686478.JPG" height="500">
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1476.PNG" height="500"> <br/>
-4. 系統傳送「主管已拒絕假單」訊息給**請假者**<br/>
+<br/>
+4. The system sends a message to the applicant saying "Your leave application has been disapproved by your supervisor.". <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954444.848882.JPG" height="500"> <br/>
-=> 假單申請失敗
+<br/>
+=> Leave application fails
 
-- 情境三：代理人拒絕
-1. 代理⼈拒絕 <br/>
+### Scenario C: Substitue disapproved
+1. Substitute disapproval <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954287.520916.JPG" height="500"> <br/>
-2. 系統傳送「代理人已拒絕假單」訊息給**請假者**<br/>
+<br/>
+2. The system sends a message to the applicant saying "Your leave application has been disapproved by your substitute.".<br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954500.939051.JPG" height="500"> <br/>
-=> 假單申請失敗
+<br/>
+=> Leave application fails
 
 ## 假單管理
 - 點選**主選單**中的**假單管理**，**請假者**可在此查看自己的請假紀錄
