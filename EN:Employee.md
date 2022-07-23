@@ -92,33 +92,33 @@ Click the **Clock in/out** button on the **Main Menu** and the **Main Menu** wil
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1487.jpg" height="150"> <br/>
 
 ### Clock in
-- Click the **Clock in** button on the **Clock In/Out Menu** and enable GPS permission. <br/><br/>
+* Click the **Clock in** button on the **Clock In/Out Menu** and enable GPS permission. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1488.PNG" height="500"> <br/><br/>
-- Click the green **Clock in** button on the pop up window. The system will record the current time and your current GPS location. <br/><br/>
+* Click the green **Clock in** button on the pop up window. The system will record the current time and your current GPS location. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1489.PNG" height="500"> <br/><br/>
-- Each employee can only clock in once a day <br/><br/>
+* Each employee can only clock in once a day <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1492.PNG" height="500"> <br/>
 
 ### Clock out
-- Click the **Clock out** button on the **Clock In/Out Menu** and enable GPS permission. <br/><br/>
+* Click the **Clock out** button on the **Clock In/Out Menu** and enable GPS permission. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1488.PNG" height="500"> <br/><br/>
-- Click the green **Clock out** button on the pop up window. The system will record the current time and your current GPS location. <br/><br/>
+* Click the green **Clock out** button on the pop up window. The system will record the current time and your current GPS location. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1493.PNG" height="500"> <br/><br/>
-- Each employee can only clock out once a day. In order to clock out, you must clock in first. <br/><br/>
+* Each employee can only clock out once a day. In order to clock out, you must clock in first. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1490.PNG" height="500"> <br/>
 
 ### Attendance tracking
-- Click the **Attendance Tracking** button on the **Clock In/Out Menu**. You can view your clock in/out history here. <br/>
-- Using the dropdown menu at the top, you can filter the clock in/out history by month. <br/><br/>
+* Click the **Attendance Tracking** button on the **Clock In/Out Menu**. You can view your clock in/out history here. <br/>
+* Using the dropdown menu at the top, you can filter the clock in/out history by month. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1495.PNG" height="500"> <br/>
 
-## 設定
-點選**主選單**中的**設定**，進入**設定**。點選左側之箭頭，可返回**主選單**。 <br/>
+## Setting
+Click the **Setting** button on the **Main Menu** and the **Main Menu** will switch to the **Setting Menu**. Click the arrow at the left of the **etting Menu** to return to the **Main Menu**. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.41.31.png" height="150">
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1496.jpg" height="150"> <br/>
 
-### 重設密碼
-- 點選**設定**中的**重設密碼**
+### Reset Password
+- Click the **Reset Password** button on the **Setting Menu**.
 - 點選**發送密碼重設信**，系統會寄發一封密碼重設信至你的信箱，點選郵件中的連結即可重設密碼 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1497.PNG" height="500">
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.34.23.png" height="500"> <br/>
