@@ -9,7 +9,7 @@ Please fill out this [form](https://docs.google.com/forms/d/e/1FAIpQLSfu9wVBvJsy
 
 ## Create an employee
 - Use `/staff/create` to create an employee
-- Set a default password for the employee and enter his/her personal information
+- Enter an employee's personal information, assign him/her to a department, and create a default password for them.
 
 ## Assign a supervisor
-- Use `/department/update` to assign a supervisor for a department
+- Use `/department/update` to assign a supervisor, who is also an employee, for a department
