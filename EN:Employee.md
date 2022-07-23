@@ -85,7 +85,8 @@ After an employee submits a leave application, the system will notify the design
 ## Leave Approval Management
 * Click the **Leave Approval Management** button on the **Main Menu**. Substitutes and supervisors can view the details of leaves assigned to them.
 * Use the dropdown menu at the top of the page to filter leaves by roles and approval status.
-- 左側箭頭可展開假單，查看其詳細資訊，如為未簽核之假單會顯示**批准**及**拒絕**按鈕，亦可於此**簽核假單** <br/>
+- Use the arrow at the left to expand the row to see more details about the leaves. The "approve" and "disapprove" buttons will be displayed in the expanded space if the leave has not yet been approved or disapproved. You can also approve or disapprove the leaves assigned to you here. <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.23.09.png" height="500"> <br/>
 
 ## 打卡
