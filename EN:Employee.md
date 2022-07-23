@@ -120,12 +120,12 @@ Click the **Setting** button on the **Main Menu** and the **Main Menu** will swi
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1496.jpg" height="150"> <br/>
 
 ### Reset Password
-- Click the **Reset Password** button on the **Setting Menu**.
-- 點選**發送密碼重設信**，系統會寄發一封密碼重設信至你的信箱，點選郵件中的連結即可重設密碼 <br/>
+* Click the **Reset Password** button on the **Setting Menu**.
+* Click on the green **Send Me Reset Password Email** button on the pop up window. The system will send a password reset email to your inbox. Follow the instructions in the email to reset your password. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1497.PNG" height="500">
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.34.23.png" height="500"> <br/>
 
-### 登出
-- 點選**設定**中的**登出** <br/>
-- 點選**登出**，登出成功後選單會自動切換至**登入選單** <br/>
+### Sign Out
+* Click the **Sign Out** button on the **Setting Menu**. <br/>
+* Click on the green **Sign Out** button on the pop up window. Upon successful sign-out, the **Setting Menu** will automatically switch to the **Sign In Menu**. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.35.48.png" height="500"> <br/>
