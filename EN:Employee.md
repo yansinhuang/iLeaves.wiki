@@ -78,7 +78,8 @@ After an employee submits a leave application, the system will notify the design
 ## Leave Management
 * Click the Leave Management button on the Main Menu. Employees can view their leave application history here.
 * To view leave details, click on the row.
-- 上方選單可依假單**開始日期**之月份進行篩選 <br/>
+* Using the dropdown menu at the top, you can filter the leaves based on the start date month. <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.21.45.png" height="500"> <br/>
 
 ## 簽核管理
