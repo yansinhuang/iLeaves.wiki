@@ -14,8 +14,8 @@ Enter `ubn`, `email` and `password` and click **Sign In**. Upon successful sign-
 If you forget your password, click **Forget Password** and enter your `email`. Please check your inbox for an email with instructions and a link for resetting your password. <br/>
 If you are logging in for the first time, the system will automatically send a password reset email to your inbox after successful login. Click the link in the email to reset your password.
 
-## Create a leave
-Click the **Create a Leave** button at the **Main Menu**. Enter **Start Date**, **End Date**, **Leave Type**, **Leave Reason** and **Substitute** and click **Submit**. For the **Substitute** section, the dropdown list will automatically include employees from the same department as the options. <br/>
+## Leave Application
+Click the **Leave Application** button at the **Main Menu**. Enter **Start Date**, **End Date**, **Leave Type**, **Leave Reason** and **Substitute** and click **Submit**. For the **Substitute** section, the dropdown list will automatically include employees from the same department as the options. <br/>
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.06.05.png" height="500"> <br/>
 <br/>
@@ -23,9 +23,11 @@ In the event that the leave application has been successfully submitted, the app
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954271.192061.JPG" height="500"> <br/>
 <br/>
-## 簽核假單
-在員工送出假單後，系統會傳送訊息給**代理人**，並進入**簽核假單**的階段，以下是簽核流程及可能發生的情境。 <br/>
+## Leave Approval
+After an employee submits a leave application, the system will notify the designated **substitute** employee and enter the **Leave Approval** process. The following is a description of the leave approval process and possible scenarios. <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.14.14.png" height="500"> <br/>
+<br/>
 
 - 情境⼀：代理⼈同意、主管同意
 1. 代理⼈同意 <br/>
