@@ -29,11 +29,15 @@ After an employee submits a leave application, the system will notify the design
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.14.14.png" height="500"> <br/>
 <br/>
 
-- 情境⼀：代理⼈同意、主管同意
-1. 代理⼈同意 <br/>
+### Scenario A: Substitute approved & Supervisor approved
+1. Substitute approval <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954287.520916.JPG" height="500"> <br/>
-2. 系統傳送「代理人已批准假單訊息給」**請假者**、傳送「是否批准假單」訊息給**部門主管**<br/>
+<br/>
+2. The system sends a message to the applicant saying "Your leave application has been approved by your substitute.". Likewise, the department supervisor receives a message asking "Do you approve this leave application?". <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954318.348889.JPG" height="500"> <br/>
+<br/>
 3. 主管同意 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954325.989308.JPG" height="500"> <br/>
 4. 系統傳送「主管已批准假單」訊息給**請假者**<br/>
