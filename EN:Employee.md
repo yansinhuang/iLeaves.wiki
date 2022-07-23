@@ -99,12 +99,12 @@ Click the **Clock in/out** button on the **Main Menu** and the **Main Menu** wil
 - Each employee can only clock in once a day <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1492.PNG" height="500"> <br/>
 
-### 簽退
-- 點選**打卡選單**中的**簽退**，並允許位置存取 <br/>
-<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1488.PNG" height="500"> <br/>
-- 點選**簽退**按鈕，系統會記錄你當前的**時間**及**位置**資訊 <br/>
-<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1493.PNG" height="500"> <br/>
-- 每日只能簽退一次，且須先**簽到**後才能**簽退** <br/>
+### Clock out
+- Click the **Clock out** button on the **Clock In/Out Menu** and enable GPS permission. <br/><br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1488.PNG" height="500"> <br/><br/>
+- Click the green **Clock out** button on the pop up window. The system will record the current time and your current GPS location. <br/><br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1493.PNG" height="500"> <br/><br/>
+- Each employee can only clock out once a day. In order to clock out, you must clock in first. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1490.PNG" height="500"> <br/>
 
 ### 打卡記錄
