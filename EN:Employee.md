@@ -89,8 +89,9 @@ After an employee submits a leave application, the system will notify the design
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.23.09.png" height="500"> <br/>
 
-## 打卡
-點選**主選單**中的**打卡**，進入**打卡選單**。點選左側之箭頭，可返回**主選單**。 <br/>
+## Clock in/out
+Click the **Clock in/out** button on the **Main Menu** and the **Main Menu** will switch to the **Clock In/Out Menu**. Click the arrow at the left of the **Clock In/Out Menu** to return to the **Main Menu**. <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.41.31.png" height="150">
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1487.jpg" height="150"> <br/>
 
