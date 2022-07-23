@@ -1,3 +1,4 @@
+* [Home](https://github.com/yansinhuang/iLeaves/wiki)
 * How to use
   * [HR](https://github.com/yansinhuang/iLeaves/wiki/HR)
   * [Employee](https://github.com/yansinhuang/iLeaves/wiki/Employee)
