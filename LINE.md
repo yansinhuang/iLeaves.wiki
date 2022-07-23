@@ -14,12 +14,12 @@ At **LINE Developers**, go to **LIFF** and click **Add** to create a new LIFF ap
 For this project, we will need for Rich Menus, which are `MAIN`, `SIGNIN`, `SETTING` and `PUNCHIN`.
 
 ## Create Rich Menu
-1. Before we start to create them, please first replace the `{YOUR_LIFF_URL}` in the files at this [page](https://github.com/yansinhuang/iLeaves/tree/master/richmenu) with your front-end web URLs.
+1. Before we start to create them, please first replace the `{YOUR_LIFF_URL}` in the files at this [folder](https://github.com/yansinhuang/iLeaves/tree/master/richmenu) with your front-end web URLs.
 2. Create Rich Menus through the API call `https://api.line.me/v2/bot/richmenu` and replace `body` with the files you just updated in Step 1.
 3. Once completed, you will obtain 4 Rich Menu IDs. Keep them properly for later use.
 
 ## Upload Rich Menu Image
-使用`https://api.line.me/v2/bot/richmenu/{RICHMENU_ID}/content`為你的Rich Menus上傳圖片，並在`RICHMENU_ID`帶入[上一步](#Create-Rich-Menu)獲得的Rich Menu ID、在`body`帶入[此頁](https://github.com/yansinhuang/iLeaves/tree/master/pictures/richmenu)的圖片。
+Upload images for your Rich Menus through the API call `https://api.line.me/v2/bot/richmenu/{RICHMENU_ID}/content`. Replace `RICHMENU_ID` with the Rich Menu IDs you have obtained in the [last step](#Create-Rich-Menu). Replace `body` with the images in this [folder](https://github.com/yansinhuang/iLeaves/tree/master/pictures/richmenu).
 
 ## Set the Default Rich Menu
 使用`https://api.line.me/v2/bot/user/all/richmenu/{RICHMENU_ID}`設定預設的Rich Menu，並在`RICHMENU_ID`帶入[上一布](#Create-Rich-Menu)獲得的`SIGNIN`Rich Menu ID。
