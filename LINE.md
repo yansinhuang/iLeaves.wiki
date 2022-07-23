@@ -29,7 +29,7 @@ Please execute steps 1-4 at **LINE Developers**:
 1. Go to **Basic Settings** and find `Channel ID`. Go to `src/config/index.js` and copy `Channel ID` to `config.line.id`
 2. Go to **Basic Settings** and find `Channel secret`. Go to `src/config/index.js` and copy `Channel secret` to `config.line.secret`.
 3. Go to **Messaging API>Channel access token>Channel access token (long-lived)**. Click **issue** to generate a **Channel access token**. Go to `src/config/index.js` and copy the token generated to `config.line.accessToken`.
-4. 打開**Messaging API>Webhook settings>Webhook URL**，將`{YOUR_API_URL}/message/linewebhook`填入該欄位，並點選**Verify**。`YOUR_API_URL`可以在[此步驟](https://github.com/yansinhuang/iLeaves/wiki/Firebase)使用的Firebase Console中的**Functions>資訊主頁**中找到。
+4. Go to **Messaging API>Webhook settings>Webhook URL**. Put `{YOUR_API_URL}/message/linewebhook` into that column and click **Verify**. You can find `YOUR_API_URL` at **Functions>Main** at **Firebase Console**, which you have used in this [step](https://github.com/yansinhuang/iLeaves/wiki/Firebase).
 
 ![YOUR_API_URL](https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/webhook.png)
 5. 將[此步驟](#Create-Rich-Menu)獲得的4組Rich Menu ID分別複製到`src/config/index.js`內的`config.richmenu.MAIN`、`config.richmenu.SIGNIN`、`config.richmenu.SETTING`、`config.richmenu.PUNCHIN`中。
