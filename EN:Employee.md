@@ -22,24 +22,24 @@ Click the **Leave Application** button at the **Main Menu**. Enter **Start Date*
 In the event that the leave application has been successfully submitted, the applicant will be notified via LINE of the success. <br/>
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954271.192061.JPG" height="500"> <br/>
-<br/>
+
 ## Leave Approval
 After an employee submits a leave application, the system will notify the designated **substitute** employee and enter the **Leave Approval** process. The following is a description of the leave approval process and possible scenarios. <br/>
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.14.14.png" height="500"> <br/>
-<br/>
 
 ### Scenario A: Substitute approved & Supervisor approved
-1. Substitute approval <br/>
-<br/>
+1. Substitute approval <br/> <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954287.520916.JPG" height="500"> <br/>
 <br/>
 2. The system sends a message to the applicant saying "Your leave application has been approved by your substitute.". Likewise, the department supervisor receives a message asking "Do you approve this leave application?". <br/>
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954318.348889.JPG" height="500"> <br/>
 <br/>
-3. 主管同意 <br/>
+3. Supervisor Approval <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954325.989308.JPG" height="500"> <br/>
+<br/>
 4. 系統傳送「主管已批准假單」訊息給**請假者**<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954337.947009.JPG" height="500"> <br/>
 => 假單申請成功
