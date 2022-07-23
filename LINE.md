@@ -32,4 +32,5 @@ Please execute steps 1-4 at **LINE Developers**:
 4. Go to **Messaging API>Webhook settings>Webhook URL**. Put `{YOUR_API_URL}/message/linewebhook` into that column and click **Verify**. You can find `YOUR_API_URL` at **Functions>Main** at **Firebase Console**, which you have used in this [step](https://github.com/yansinhuang/iLeaves/wiki/Firebase).
 
 ![YOUR_API_URL](https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/webhook.png)
-5. 將[此步驟](#Create-Rich-Menu)獲得的4組Rich Menu ID分別複製到`src/config/index.js`內的`config.richmenu.MAIN`、`config.richmenu.SIGNIN`、`config.richmenu.SETTING`、`config.richmenu.PUNCHIN`中。
+
+5. Go to `src/config/index.js`. Copy the 4 Rich Menu IDs, which you have obtained in this [step](#Create-Rich-Menu) to `config.richmenu.MAIN`, `config.richmenu.SIGNIN`, `config.richmenu.SETTING` and `config.richmenu.PUNCHIN`.
