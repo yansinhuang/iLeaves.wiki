@@ -7,8 +7,8 @@ Please join iLeaves LINE official account @567dgqyu to access the following feat
 - Enter `ubn`, `email` and `password` and click **Sign In**. Upon successful sign-in, the **Sign In Menu** will automatically switch to the **Main Menu**. <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1464.PNG" height="500">
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 上午11.55.38.png" height="500"> <br/>
-- 如忘記密碼，請點選**忘記密碼**，並輸入已註冊之`email`，系統會寄發一封密碼重設信至你的信箱 <br/>
-- 如為首次登入，登入成功後系統會自動寄發一封密碼重設信至你的信箱，點選郵件中的連結即可重設密碼
+- If you forget your password, click **Forget Password** and enter your `email`. Please check your inbox for an email with instructions and a link for resetting your password. <br/>
+- If you are logging in for the first time, the system will automatically send a password reset email to your inbox after successful login. Click the link in the email to reset your password.
 
 ## 新增假單
 點選**主選單**中的**新增假單**，輸入**開始日期**、**結束日期**、**假勤類別**、**假勤事由**、**職務代理人**，並點選**送出假單**。其中**職務代理人**系統會自動抓取同部門的員工作為選項。<br/>
