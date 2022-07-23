@@ -2,15 +2,11 @@
 Please join iLeaves LINE official account @567dgqyu to access the following features. <br/>
 
 ## Sign in
-Click **Sign In Menu** or **Welcome Message** to Bind your LINE account to iLeaves account<br/>
-<br/>
-<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1463.PNG" height="500"> <br/>
-<br/>
-Enter `ubn`, `email` and `password` and click **Sign In**. Upon successful sign-in, the **Sign In Menu** will automatically switch to the **Main Menu**. <br/>
-<br/>
+Click **Sign In Menu** or **Welcome Message** to Bind your LINE account to iLeaves account<br/><br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1463.PNG" height="500"> <br/><br/>
+Enter `ubn`, `email` and `password` and click **Sign In**. Upon successful sign-in, the **Sign In Menu** will automatically switch to the **Main Menu**. <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1464.PNG" height="500">
-<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 上午11.55.38.png" height="500"> <br/>
-<br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 上午11.55.38.png" height="500"> <br/><br/>
 If you forget your password, click **Forget Password** and enter your `email`. Please check your inbox for an email with instructions and a link for resetting your password. <br/>
 If you are logging in for the first time, the system will automatically send a password reset email to your inbox after successful login. Click the link in the email to reset your password.
 
@@ -96,14 +92,11 @@ Click the **Clock in/out** button on the **Main Menu** and the **Main Menu** wil
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1487.jpg" height="150"> <br/>
 
 ### Clock in
-- Click the **Clock in** button on the **Clock In/Out Menu** and enable GPS permission. <br/>
-<br/>
-<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1488.PNG" height="500"> <br/>
-- Click the green **Clock in** button on the pop up window. The system will record the current time and your current GPS location. <br/>
-<br/>
-<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1489.PNG" height="500"> <br/>
-- Each employee can only clock in once a day <br/>
-<br/>
+- Click the **Clock in** button on the **Clock In/Out Menu** and enable GPS permission. <br/><br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1488.PNG" height="500"> <br/><br/>
+- Click the green **Clock in** button on the pop up window. The system will record the current time and your current GPS location. <br/><br/>
+<img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1489.PNG" height="500"> <br/><br/>
+- Each employee can only clock in once a day <br/><br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1492.PNG" height="500"> <br/>
 
 ### 簽退
