@@ -2,25 +2,27 @@
 Please join iLeaves LINE official account @567dgqyu to access the following features. <br/>
 
 ## Sign in
-- Click **Sign In Menu** or **Welcome Message** to Bind your LINE account to iLeaves account<br/>
+Click **Sign In Menu** or **Welcome Message** to Bind your LINE account to iLeaves account<br/>
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1463.PNG" height="500"> <br/>
 <br/>
-- Enter `ubn`, `email` and `password` and click **Sign In**. Upon successful sign-in, the **Sign In Menu** will automatically switch to the **Main Menu**. <br/>
+Enter `ubn`, `email` and `password` and click **Sign In**. Upon successful sign-in, the **Sign In Menu** will automatically switch to the **Main Menu**. <br/>
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1464.PNG" height="500">
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 上午11.55.38.png" height="500"> <br/>
 <br/>
-- If you forget your password, click **Forget Password** and enter your `email`. Please check your inbox for an email with instructions and a link for resetting your password. <br/>
-- If you are logging in for the first time, the system will automatically send a password reset email to your inbox after successful login. Click the link in the email to reset your password.
+If you forget your password, click **Forget Password** and enter your `email`. Please check your inbox for an email with instructions and a link for resetting your password. <br/>
+If you are logging in for the first time, the system will automatically send a password reset email to your inbox after successful login. Click the link in the email to reset your password.
 
 ## Create a leave
 Click the **Create a Leave** button at the **Main Menu**. Enter **Start Date**, **End Date**, **Leave Type**, **Leave Reason** and **Substitute** and click **Submit**. For the **Substitute** section, the dropdown list will automatically include employees from the same department as the options. <br/>
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.06.05.png" height="500"> <br/>
-成功送出假單後，系統會傳送訊息通知申請人假單已成功送出。 <br/>
+<br/>
+In the event that the leave application has been successfully submitted, the applicant will be notified via LINE of the success. <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/LINE_capture_615954271.192061.JPG" height="500"> <br/>
-
+<br/>
 ## 簽核假單
 在員工送出假單後，系統會傳送訊息給**代理人**，並進入**簽核假單**的階段，以下是簽核流程及可能發生的情境。 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.14.14.png" height="500"> <br/>
