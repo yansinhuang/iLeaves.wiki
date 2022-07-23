@@ -75,9 +75,9 @@ After an employee submits a leave application, the system will notify the design
 <br/>
 => Leave application fails
 
-## 假單管理
-- 點選**主選單**中的**假單管理**，**請假者**可在此查看自己的請假紀錄
-- 點選橫列會顯示假單之詳細資訊
+## Leave Management
+* Click the Leave Management button on the Main Menu. Employees can view their leave application history here.
+* To view leave details, click on the row.
 - 上方選單可依假單**開始日期**之月份進行篩選 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/截圖 2020-07-10 下午12.21.45.png" height="500"> <br/>
 
