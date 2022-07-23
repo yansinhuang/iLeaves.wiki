@@ -99,9 +99,11 @@ Click the **Clock in/out** button on the **Main Menu** and the **Main Menu** wil
 - Click the **Clock in** button on the **Clock In/Out Menu** and enable GPS permission. <br/>
 <br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1488.PNG" height="500"> <br/>
-- 點選**簽到**按鈕，系統會記錄你當前的**時間**及**位置**資訊 <br/>
+- Click the green **Clock in** button on the pop up window. The system will record the current time and your current GPS location. <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1489.PNG" height="500"> <br/>
-- 每日只能簽到一次 <br/>
+- Each employee can only clock in once a day <br/>
+<br/>
 <img src="https://github.com/yansinhuang/iLeaves/blob/master/pictures/wiki/IMG_1492.PNG" height="500"> <br/>
 
 ### 簽退
